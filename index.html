@@ -611,7 +611,7 @@
       </div>
     </section>
 
-    <!-- Contato -->
+   <!-- Contato -->
     <section id="contato" class="py-24 px-6 bg-white">
       <div class="max-w-3xl mx-auto text-center">
         <span class="text-xs font-semibold uppercase tracking-widest text-subtle">Contato</span>
@@ -628,4 +628,277 @@
             <span id="email-btn-text">jessycamartins92@hotmail.com</span>
           </button>
 
-          <a href="
+          <a href="https://wa.me/5534991204839" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white border border-border text-ink text-sm font-medium hover:bg-zinc-50 transition-colors">
+            <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            WhatsApp (34) 99120-4839
+          </a>
+
+          <a href="https://www.linkedin.com/in/jessycamartins" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white border border-border text-ink text-sm font-medium hover:bg-zinc-50 transition-colors">
+            LinkedIn
+            <svg class="w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-border/80 bg-canvas">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-subtle">
+      <p>© 2026 Jéssyca Martins. Todos os direitos reservados.</p>
+      <p>Marketing | Geração de Demandas | CRM & Inteligência Comercial</p>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalhes do Case -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-zinc-950/40 backdrop-blur-xs modal-backdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-white border border-border rounded-2xl max-w-2xl w-full p-6 md:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeModal()" aria-label="Fechar" class="absolute top-6 right-6 w-8 h-8 rounded-full bg-canvas border border-border flex items-center justify-center text-muted hover:text-ink transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast de Feedback -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-ink text-white text-xs font-medium shadow-lg">
+    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+    <span>E-mail copiado para a área de transferência!</span>
+  </div>
+
+  <script>
+    const casesData = {
+      case1: {
+        category: "CRM & HubSpot",
+        company: "Lecom Tecnologia",
+        title: "Arquitetura de CRM, Higienização de Base & Fluxos de Nutrição",
+        metrics: [
+          { value: "-42%", label: "Tempo de atendimento (SLA) ao lead" },
+          { value: "+28%", label: "Conversão de MQL para SQL" },
+          { value: "95%", label: "Consistência de campos obrigatórios" },
+          { value: "18h/mês", label: "Economizadas com automação de triagem" }
+        ],
+        challenge: "A operação de marketing e vendas recebia alto volume de leads vindos de múltiplas fontes digitais, porém com registros duplicados, campos incompletos e demora na distribuição manual para os SDRs, dificultando a leitura real do funil.",
+        execution: [
+          "Auditoria, higienização e enriquecimento completo da base ativa no HubSpot CRM.",
+          "Criação de regras automatizadas de roteamento e distribuição de leads (LDR) com alertas imediatos para o time comercial.",
+          "Desenvolvimento de fluxos automatizados de nutrição por estágio de maturidade e painéis gerenciais para acompanhamento semanal de conversão."
+        ],
+        impact: "Redução de 42% no SLA de primeiro contato comercial, aumento de 28% na taxa de passagem de MQL para SQL e previsibilidade nos relatórios de receita atribuída ao marketing.",
+        tools: ["HubSpot CRM", "HubSpot Sales & Marketing", "Automação de Fluxos", "Dashboards & RevOps"]
+      },
+      case2: {
+        category: "Community & Social",
+        company: "B-Young Social Media Co. (Bioré e John Frieda)",
+        title: "Gestão de Comunidade, SAC 2.0 & Collabs no TikTok para Marcas Globais",
+        metrics: [
+          { value: "+65%", label: "Engajamento orgânico no TikTok" },
+          { value: "3,2M+", label: "Visualizações orgânicas em collabs" },
+          { value: "< 2h", label: "Tempo médio de resposta no SAC 2.0" },
+          { value: "94%", label: "Sentimento positivo nas interações" }
+        ],
+        challenge: "Manter a autenticidade e o tom de voz global de duas marcas internacionais de beleza (Bioré e John Frieda) no mercado brasileiro, respondendo às dúvidas técnicas sobre skincare e haircare com agilidade e surfando tendências do TikTok.",
+        execution: [
+          "Operação diária de SAC 2.0 e gestão de comunidade no Instagram, TikTok, Facebook e YouTube com playbook de respostas consultivas.",
+          "Mapeamento de micro e médios criadores de conteúdo para collabs nativas no TikTok alinhadas às rotinas reais de uso dos produtos.",
+          "Monitoramento contínuo de menções, tendências de áudio/formato e feedbacks de consumidores para retroalimentar o calendário editorial."
+        ],
+        impact: "Crescimento de 65% no engajamento orgânico no TikTok, mais de 3,2 milhões de visualizações acumuladas nas campanhas de collab e fortalecimento da percepção de proximidade das marcas.",
+        tools: ["TikTok", "Instagram", "SAC 2.0", "Marketing de Influência", "Social Listening"]
+      },
+      case3: {
+        category: "Conteúdo & Eventos",
+        company: "Lecom Tecnologia",
+        title: "Máquina de Webinars & Geração de Demanda B2B Ponta a Ponta",
+        metrics: [
+          { value: "1.800+", label: "Inscritos em 6 edições de webinars" },
+          { value: "44%", label: "Taxa média de comparecimento ao vivo" },
+          { value: "310+", label: "Leads qualificados pós-evento" },
+          { value: "+22%", label: "Taxa de abertura nas réguas de e-mail" }
+        ],
+        challenge: "Transformar eventos online e presenciais em canais recorrentes de geração de pipeline B2B, conectando a captação de inscritos à qualificação comercial pós-evento sem perda de engajamento.",
+        execution: [
+          "Gestão integral das etapas pré, durante e pós-evento: cronograma, alinhamento com palestrantes, moderação ao vivo e cobertura em tempo real no LinkedIn e Instagram.",
+          "Construção de Landing Pages de alta conversão em WordPress/Elementor integradas diretamente aos formulários e listas dinâmicas do HubSpot.",
+          "Criação de réguas segmentadas de lembrete (D-3, D-1, 1h antes) e fluxos pós-evento separados entre participantes ao vivo e ausentes."
+        ],
+        impact: "Mais de 1.800 profissionais inscritos ao longo de 6 edições, 44% de taxa média de comparecimento ao vivo (acima do benchmark B2B de 30-35%) e mais de 310 leads qualificados entregues ao time comercial.",
+        tools: ["WordPress", "Elementor", "HubSpot Marketing", "LinkedIn", "E-mail Marketing"]
+      },
+      case4: {
+        category: "Conteúdo & Social",
+        company: "Lecom Tecnologia",
+        title: "Posicionamento Executivo no LinkedIn & Otimização de LPs",
+        metrics: [
+          { value: "+140%", label: "Alcance orgânico nos perfis C-level" },
+          { value: "3,8x", label: "Aumento em interações qualificadas" },
+          { value: "+31%", label: "Taxa de conversão média em LPs" },
+          { value: "12+", label: "Landing pages lançadas e otimizadas" }
+        ],
+        challenge: "Humanizar a comunicação técnica da empresa B2B por meio da voz de suas lideranças no LinkedIn, enquanto elevava a taxa de conversão das páginas de captura de materiais ricos e demonstrações.",
+        execution: [
+          "Entrevistas rápidas e curadoria de pautas para produção de conteúdos estratégicos nos perfis de executivos no LinkedIn.",
+          "Reestruturação visual e de copywriting em mais de 12 Landing Pages no WordPress/Elementor, simplificando formulários e reforçando provas sociais.",
+          "Integração de UTMs e rastreamento de origem no HubSpot para mensurar exatamente quais conteúdos geravam oportunidades reais."
+        ],
+        impact: "Expansão de 140% no alcance orgânico dos perfis executivos, multiplicação por 3,8x nas interações com decisores do setor e ganho de 31% na conversão das landing pages.",
+        tools: ["LinkedIn Executive", "WordPress", "Elementor", "Copywriting B2B", "HubSpot Tracking"]
+      },
+      case5: {
+        category: "Inteligência Comercial",
+        company: "ValeCard",
+        title: "Prospecção Outbound & Mapeamento de Contas Corporativas B2B",
+        metrics: [
+          { value: "85+", label: "Reuniões comerciais agendadas" },
+          { value: "38%", label: "Conversão de conexão para qualificação" },
+          { value: "420+", label: "Contas corporativas mapeadas" },
+          { value: "100%", label: "Higiene e registro no pipeline" }
+        ],
+        challenge: "Identificar oportunidades de expansão em empresas de médio e grande porte no setor de benefícios corporativos e gestão de frotas, estruturando abordagens consultivas desde o primeiro contato.",
+        execution: [
+          "Pesquisa de inteligência de mercado para mapeamento de perfil de cliente ideal (ICP) e identificação de decisores de RH e Suprimentos.",
+          "Execução de cadências multicanal (telefone, e-mail e LinkedIn) com roteiros personalizados por dor setorial.",
+          "Qualificação rigorosa de perfil e passagem de bastão estruturada para os executivos de contas."
+        ],
+        impact: "Mais de 85 reuniões qualificadas agendadas para o time de vendas, 38% de conversão entre conexões efetivas e avanço para diagnóstico e criação de uma base mapeada de 420+ contas.",
+        tools: ["Prospecção Outbound", "Inteligência de Mercado", "LinkedIn Sales", "Qualificação B2B"]
+      },
+      case6: {
+        category: "Gestão de Contas & Mídia",
+        company: "Wake & X idea Agência",
+        title: "Operação Multi-Contas & Fluxo Integrado de Campanhas Digitais",
+        metrics: [
+          { value: "10+", label: "Contas geridas simultaneamente" },
+          { value: "98%", label: "Entregas realizadas dentro do prazo" },
+          { value: "40+", label: "Campanhas digitais lançadas" },
+          { value: "-25%", label: "Retrabalho entre criação e mídia" }
+        ],
+        challenge: "Orquestrar demandas simultâneas de clientes de segmentos diversos (tecnologia, agronegócio, serviços financeiros e varejo), garantindo alinhamento entre planejamento estratégico, criação e mídia paga.",
+        execution: [
+          "Coleta de briefings estratégicos e tradução das metas de negócio em cronogramas claros para os times de design, redação e tráfego.",
+          "Acompanhamento de campanhas para contas como UP Brasil, Iron Mountain Brasil, Zeus Agrotech e Sete Capital.",
+          "Padronização de checklists de validação antes da subida de campanhas e apresentação periódica de resultados aos clientes."
+        ],
+        impact: "Gestão fluida de mais de 10 contas simultâneas com 98% de pontualidade nas entregas, redução de 25% no retrabalho interno e alto índice de retenção das contas atendidas.",
+        tools: ["Planejamento de Marketing", "Gestão de Tráfego", "Atendimento Publicitário", "Gestão de Projetos"]
+      }
+    };
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-ink', 'text-white');
+          b.classList.add('bg-white', 'border', 'border-border', 'text-muted');
+        });
+        btn.classList.remove('bg-white', 'border', 'border-border', 'text-muted');
+        btn.classList.add('bg-ink', 'text-white');
+
+        const filter = btn.getAttribute('data-filter');
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    const modal = document.getElementById('case-modal');
+    const modalContent = document.getElementById('modal-content');
+
+    function openModal(caseId) {
+      const data = casesData[caseId];
+      if (!data) return;
+
+      const metricsHtml = data.metrics.map(m => `
+        <div class="p-3.5 rounded-xl bg-canvas border border-border/80">
+          <p class="font-display font-bold text-lg text-ink">${m.value}</p>
+          <p class="text-[11px] text-subtle leading-snug mt-0.5">${m.label}</p>
+        </div>
+      `).join('');
+
+      const executionHtml = data.execution.map(item => `
+        <li class="flex items-start gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-ink mt-2 shrink-0"></span>
+          <span>${item}</span>
+        </li>
+      `).join('');
+
+      const toolsHtml = data.tools.map(t => `
+        <span class="px-2.5 py-1 text-xs rounded-md bg-canvas border border-border text-muted">${t}</span>
+      `).join('');
+
+      modalContent.innerHTML = `
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-700">${data.category}</span>
+          <span class="text-xs text-subtle">${data.company}</span>
+        </div>
+        <h3 class="font-display font-bold text-2xl text-ink mb-6 leading-snug pr-8">${data.title}</h3>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+          ${metricsHtml}
+        </div>
+        
+        <div class="space-y-5 text-sm text-muted leading-relaxed">
+          <div>
+            <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-ink mb-1.5">Contexto & Desafio</h4>
+            <p>${data.challenge}</p>
+          </div>
+          <div>
+            <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-ink mb-2">Execução & Estratégia</h4>
+            <ul class="space-y-2">${executionHtml}</ul>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-border">
+            <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-ink mb-1">Impacto Gerado</h4>
+            <p class="text-ink font-medium">${data.impact}</p>
+          </div>
+          <div>
+            <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-ink mb-2">Ferramentas & Competências</h4>
+            <div class="flex flex-wrap gap-2">${toolsHtml}</div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target === modal) {
+        closeModal();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    function copyEmail() {
+      const email = 'jessycamartins92@hotmail.com';
+      navigator.clipboard.writeText(email).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 3000);
+      });
+    }
+  </script>
+</body>
+</html>
